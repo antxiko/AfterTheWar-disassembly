@@ -1,0 +1,431 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x4000 ===== PRIMERA PARTE: DIBUJOS, MAPAS Y SONIDOS =====
+B 0x4000 Por donde se cruzan el marcador y las variables: el marcador se carga encima de lo que luego es el bufer de la ventana
+D 0x4000 0x4101 tablaInterrupcion Al arrancar, 257 bytes iguales a 0x41: la tabla del modo 2 de interrupciones, que manda a 0x4141. La cinta ya la trae puesta
+D 0x4101 0x4150 variablesBiblioteca Variables de la biblioteca: el cursor (0x4102), las filas del teclado (0x4104), la tecla (0x410F), los cuadros (0x4111), la semilla (0x4114) y el salto a la interrupcion (0x4141). La cinta trae lo que habia
+D 0x4150 0x42b0 marcadorColores Los colores del marcador, once filas de 32, con el formato del Spectrum
+F 0x4150 32
+D 0x42b0 0x42b2 fondoGuardado Desde aqui se guarda jugando lo que tapan las figuras, encima del dibujo del marcador
+D 0x42b2 0x4db2 marcadorDibujo El dibujo del marcador, once filas de 32 caracteres. Desde 0x4AB0 lo pisa el bufer de la ventana
+F 0x42b2 16
+D 0x4db2 0x5af0 bufer El resto del bufer de la ventana: 104 lineas de 40 bytes desde 0x4AB0. La cinta trae la ultima imagen que tuvo
+F 0x4db2 16
+D 0x5af0 0x5cc8 letras La letra: ocho bytes por caracter, del espacio a la Z. El asterisco de la primera parte es la bola de la energia
+F 0x5af0 8
+D 0x5cc8 0x61a8 resto_5CC8 Trozo de un dibujo grande con mascara que no es de ninguna pieza: nadie lo lee. En las dos partes es el mismo
+F 0x5cc8 14
+D 0x61a8 0x6300 listaFondo Jugando, la lista de lo que tapan las figuras; delante, un cero. En la cinta, mas del mismo dibujo
+F 0x61a8 16
+D 0x6300 0x6400 tablaMedioByte Al arrancar, cada numero con sus dos mitades cambiadas. En la cinta, mas del mismo dibujo
+F 0x6300 16
+D 0x6400 0x6426 sonidoCaida La caida de un enemigo o del protagonista (0). Voz A
+F 0x6400 16
+D 0x6426 0x6464 sonidoTiro El tiro del pistolero (1)
+F 0x6426 16
+D 0x6464 0x6472 sonido2 El 2. No lo pide nadie
+F 0x6464 16
+D 0x6472 0x648c sonidoGolpe1 Un golpe (3)
+F 0x6472 16
+D 0x648c 0x64a6 sonidoGolpe2 Otro golpe (4)
+F 0x648c 16
+D 0x64a6 0x64d0 sonidoEstallido El estallido de la bomba (5)
+F 0x64a6 16
+D 0x64d0 0x64e0 sonidoBomba El pitido de la bomba, y el de elegir una tecla (6)
+F 0x64d0 16
+D 0x64e0 0x64e1 sonido7 El 7, vacio
+F 0x64e0 16
+D 0x64e1 0x65f4 resto_64E1 Restos del mismo dibujo que hay en 0x5CC8
+F 0x64e1 14
+D 0x65f4 0x6658 bloquesTabla Donde empieza cada bloque de decorado, contado desde 0x2B5C. Los diez ultimos huecos van vacios
+F 0x65f4 w8
+D 0x6658 0x665e bloque_00 Cuantas piezas y, de cada una, numero, columna, linea y veces a lo ancho y a lo alto. Piezas 00
+F 0x6658 1,5
+D 0x665e 0x6664 bloque_01 Piezas 01
+F 0x665e 1,5
+D 0x6664 0x666a bloque_02 Piezas 02
+F 0x6664 1,5
+D 0x666a 0x6670 bloque_03 Piezas 09
+F 0x666a 1,5
+D 0x6670 0x6676 bloque_04 Piezas 27
+F 0x6670 1,5
+D 0x6676 0x668b bloque_05 Piezas 22, 2C, 24, 2A
+F 0x6676 1,5
+D 0x668b 0x66a0 bloque_06 Piezas 23, 2C, 25, 2B
+F 0x668b 1,5
+D 0x66a0 0x66b5 bloque_07 Piezas 26, 2C, 25, 2B
+F 0x66a0 1,5
+D 0x66b5 0x66bb bloque_08 Piezas 29
+F 0x66b5 1,5
+D 0x66bb 0x66c1 bloque_09 Piezas 28
+F 0x66bb 1,5
+D 0x66c1 0x66c7 bloque_10 Piezas 15
+F 0x66c1 1,5
+D 0x66c7 0x66cd bloque_11 Piezas 1A
+F 0x66c7 1,5
+D 0x66cd 0x66d3 bloque_12 Piezas 1C
+F 0x66cd 1,5
+D 0x66d3 0x66e8 bloque_13 Piezas 2D, 2E, 2F, 30
+F 0x66d3 1,5
+D 0x66e8 0x66f3 bloque_14 Piezas 1F, 20
+F 0x66e8 1,5
+D 0x66f3 0x66f9 bloque_15 Piezas 10
+F 0x66f3 1,5
+D 0x66f9 0x66ff bloque_16 Piezas 11
+F 0x66f9 1,5
+D 0x66ff 0x6705 bloque_17 Piezas 12
+F 0x66ff 1,5
+D 0x6705 0x6710 bloque_18 Piezas 21, 20
+F 0x6705 1,5
+D 0x6710 0x6720 bloque_19 Piezas 21, 20, 1E
+F 0x6710 1,5
+D 0x6720 0x6726 bloque_20 Piezas 1B
+F 0x6720 1,5
+D 0x6726 0x672c bloque_21 Piezas 1D
+F 0x6726 1,5
+D 0x672c 0x6741 bloque_22 Piezas 2D, 2E, 2F, 30
+F 0x672c 1,5
+D 0x6741 0x6747 bloque_23 Piezas 03
+F 0x6741 1,5
+D 0x6756 0x675c bloque_24 Piezas 04
+F 0x6756 1,5
+D 0x6761 0x6771 bloque_25 Piezas 0A, 0B, 0E
+F 0x6761 1,5
+D 0x6771 0x677c bloque_26 Piezas 0A, 0C
+F 0x6771 1,5
+D 0x677c 0x678c bloque_27 Piezas 0A, 0C, 0F
+F 0x677c 1,5
+D 0x678c 0x679c bloque_28 Piezas 0A, 0D, 0F
+F 0x678c 1,5
+D 0x679c 0x67a2 bloque_29 Piezas 13
+F 0x679c 1,5
+D 0x67a2 0x67a8 bloque_30 Piezas 14
+F 0x67a2 1,5
+D 0x67a8 0x67b3 bloque_31 Piezas 1E, 20
+F 0x67a8 1,5
+D 0x67b3 0x67be bloque_32 Piezas 0A, 0D
+F 0x67b3 1,5
+D 0x67be 0x67c4 bloque_33 Piezas 19
+F 0x67be 1,5
+D 0x67c4 0x67cf bloque_34 Piezas 17, 16
+F 0x67c4 1,5
+D 0x67cf 0x67e4 bloque_35 Piezas 16, 17, 17, 16
+F 0x67cf 1,5
+D 0x67e4 0x67ea bloque_36 Piezas 18
+F 0x67e4 1,5
+D 0x67ea 0x67f0 bloque_37 Piezas 06
+F 0x67ea 1,5
+D 0x67f0 0x6800 bloque_38 Piezas 05, 07, 08
+F 0x67f0 1,5
+D 0x6800 0x680b bloque_39 Piezas 01, 01
+F 0x6800 1,5
+D 0x6747 0x6756 resto_6747 Piezas que le sobran al bloque 23: su cuenta no llega a ellas
+F 0x6747 5
+D 0x675c 0x6761 resto_675C Piezas que le sobran al bloque 24: su cuenta no llega a ellas
+F 0x675c 5
+D 0x680b 0x684c resto_680B Sin uso
+D 0x684c 0x6970 piezasTabla Donde empieza cada una de las 146 piezas
+F 0x684c w8
+D 0x6970 0x6991 resto_6970 Treinta y tres bytes sin uso, casi todos a cero
+D 0x6991 0x6b49 decoradoFase1 El decorado de la fase 1: columna del recorrido, linea, desplazamiento y numero de bloque
+F 0x6991 5
+D 0x6b49 0x6d4c decoradoFase2 El decorado de la fase 2: columna del recorrido, linea, desplazamiento y numero de bloque
+F 0x6b49 5
+D 0x6d4c 0x6f54 decoradoFase3 El decorado de la fase 3: columna del recorrido, linea, desplazamiento y numero de bloque
+F 0x6d4c 5
+D 0x6f54 0x6f96 pieza_00 Suelo. 32 x 16 puntos
+F 0x6f54 2,4
+D 0x6f96 0x7028 pieza_01 Edificios al fondo. 48 x 24 puntos
+F 0x6f96 2,6
+D 0x7028 0x70ba pieza_02 Edificios al fondo, con una torre. 48 x 24 puntos
+F 0x7028 2,6
+D 0x70ba 0x71fc pieza_03 Estatua rota, mitad izquierda. 40 x 64 puntos
+F 0x70ba 2,5
+D 0x71fc 0x733e pieza_04 Estatua rota, mitad derecha. 40 x 64 puntos
+F 0x71fc 2,5
+D 0x733e 0x7400 pieza_05 Letrero MANHATTAN STATION. 64 x 24 puntos
+F 0x733e 2,8
+D 0x7400 0x7442 pieza_06 Letrero SUBWAY. 8 x 64 puntos
+F 0x7400 2,1
+D 0x7442 0x7454 pieza_07 Remate de esquina. 8 x 16 puntos
+F 0x7442 2,1
+D 0x7454 0x7476 pieza_08 Barandilla. 16 x 16 puntos
+F 0x7454 2,2
+D 0x7476 0x74d8 pieza_09 Pared rayada. 32 x 24 puntos
+F 0x7476 2,4
+D 0x74d8 0x74fa pieza_0A Cornisa. 32 x 8 puntos
+F 0x74d8 2,4
+D 0x74fa 0x755c pieza_0B Ladrillo con arco. 32 x 24 puntos
+F 0x74fa 2,4
+D 0x755c 0x75be pieza_0C Ladrillo con dos franjas. 32 x 24 puntos
+F 0x755c 2,4
+D 0x75be 0x7620 pieza_0D Ladrillo con franja. 32 x 24 puntos
+F 0x75be 2,4
+D 0x7620 0x7682 pieza_0E Reja. 16 x 48 puntos
+F 0x7620 2,2
+D 0x7682 0x76b4 pieza_0F Borde de la reja. 8 x 48 puntos
+F 0x7682 2,1
+D 0x76b4 0x7706 pieza_10 Persiana. 40 x 16 puntos
+F 0x76b4 2,5
+D 0x7706 0x7768 pieza_11 Persiana con zocalo. 32 x 24 puntos
+F 0x7706 2,4
+D 0x7768 0x77e2 pieza_12 Farola caida. 40 x 24 puntos
+F 0x7768 2,5
+D 0x77e2 0x788c pieza_13 Coche, la trasera. 56 x 24 puntos
+F 0x77e2 2,7
+D 0x788c 0x7906 pieza_14 Coche, la delantera. 40 x 24 puntos
+F 0x788c 2,5
+D 0x7906 0x7980 pieza_15 Cubo de basura. 24 x 40 puntos
+F 0x7906 2,3
+D 0x7980 0x79ca pieza_16 Escombros. 24 x 24 puntos
+F 0x7980 2,3
+D 0x79ca 0x7a14 pieza_17 Escombros con hueco. 24 x 24 puntos
+F 0x79ca 2,3
+D 0x7a14 0x7ade pieza_18 Boquete. 40 x 40 puntos
+F 0x7a14 2,5
+D 0x7ade 0x7b00 pieza_19 Cornisa de otro edificio. 32 x 8 puntos
+F 0x7ade 2,4
+D 0x7b00 0x7ba2 pieza_1A Pared desconchada. 16 x 80 puntos
+F 0x7b00 2,2
+D 0x7ba2 0x7bec pieza_1B Borde de la pared desconchada. 8 x 72 puntos
+F 0x7ba2 2,1
+D 0x7bec 0x7c2e pieza_1C Pared con metralla. 32 x 16 puntos
+F 0x7bec 2,4
+D 0x7c2e 0x7c50 pieza_1D Grieta. 16 x 16 puntos
+F 0x7c2e 2,2
+D 0x7c50 0x7cb2 pieza_1E Tablon. 32 x 24 puntos
+F 0x7c50 2,4
+D 0x7cb2 0x7d54 pieza_1F Puerta con ventana. 32 x 40 puntos
+F 0x7cb2 2,4
+D 0x7d54 0x7db6 pieza_20 Ventana. 32 x 24 puntos
+F 0x7d54 2,4
+D 0x7db6 0x7e78 pieza_21 Cristal roto. 32 x 48 puntos
+F 0x7db6 2,4
+D 0x7e78 0x7e9a pieza_22 Ladrillos con sombra. 16 x 16 puntos
+F 0x7e78 2,2
+D 0x7e9a 0x7ebc pieza_23 Ladrillos. 16 x 16 puntos
+F 0x7e9a 2,2
+D 0x7ebc 0x7ede pieza_24 Ladrillos con sombra 2. 16 x 16 puntos
+F 0x7ebc 2,2
+D 0x7ede 0x7f00 pieza_25 Ladrillos claros. 16 x 16 puntos
+F 0x7ede 2,2
+D 0x7f00 0x7f22 pieza_26 Ladrillos con junta. 16 x 16 puntos
+F 0x7f00 2,2
+D 0x7f22 0x7f64 pieza_27 Hormigon. 32 x 16 puntos
+F 0x7f22 2,4
+D 0x7f64 0x7fe6 pieza_28 Escaparate. 32 x 32 puntos
+F 0x7f64 2,4
+D 0x7fe6 0x8048 pieza_29 Ventana enrejada. 32 x 24 puntos
+F 0x7fe6 2,4
+D 0x8048 0x806a pieza_2A Pared en sombra. 16 x 16 puntos
+F 0x8048 2,2
+D 0x806a 0x808c pieza_2B Pared gris. 16 x 16 puntos
+F 0x806a 2,2
+D 0x808c 0x809e pieza_2C Bordillo. 16 x 8 puntos
+F 0x808c 2,2
+D 0x809e 0x80d0 pieza_2D Acera rota. 48 x 8 puntos
+F 0x809e 2,6
+D 0x80d0 0x8102 pieza_2E Acera. 48 x 8 puntos
+F 0x80d0 2,6
+D 0x8102 0x8134 pieza_2F Acera con raya. 48 x 8 puntos
+F 0x8102 2,6
+D 0x8134 0x813e pieza_30 Un hueco negro. 8 x 8 puntos
+F 0x8134 2,1
+D 0x813e 0x8240 pieza_31 Torso de frente. 32 x 32 puntos, con mascara
+F 0x813e 2,8
+D 0x8240 0x8262 pieza_32 Punio. 8 x 16 puntos, con mascara
+F 0x8240 2,2
+D 0x8262 0x8324 pieza_33 Torso con el brazo encogido. 24 x 32 puntos, con mascara
+F 0x8262 2,6
+D 0x8324 0x8366 pieza_34 Punio adelantado. 16 x 16 puntos, con mascara
+F 0x8324 2,4
+D 0x8366 0x8468 pieza_35 Torso encogido. 32 x 32 puntos, con mascara
+F 0x8366 2,8
+D 0x8468 0x848a pieza_36 Mano. 8 x 16 puntos, con mascara
+F 0x8468 2,2
+D 0x848a 0x854c pieza_37 Torso girado. 24 x 32 puntos, con mascara
+F 0x848a 2,6
+D 0x854c 0x85ae pieza_38 Brazo estirado. 24 x 16 puntos, con mascara
+F 0x854c 2,6
+D 0x85ae 0x86b0 pieza_39 Torso echado atras. 32 x 32 puntos, con mascara
+F 0x85ae 2,8
+D 0x86b0 0x87b2 pieza_3A Torso doblado. 32 x 32 puntos, con mascara
+F 0x86b0 2,8
+D 0x87b2 0x8874 pieza_3B Piernas andando 1. 24 x 32 puntos, con mascara
+F 0x87b2 2,6
+D 0x8874 0x89b6 pieza_3C Piernas andando 2. 40 x 32 puntos, con mascara
+F 0x8874 2,10
+D 0x89b6 0x8af8 pieza_3D Piernas andando 3. 40 x 32 puntos, con mascara
+F 0x89b6 2,10
+D 0x8af8 0x8bea pieza_3E Piernas de rodillas. 40 x 24 puntos, con mascara
+F 0x8af8 2,10
+D 0x8bea 0x8d2c pieza_3F Piernas en el aire. 32 x 40 puntos, con mascara
+F 0x8bea 2,8
+D 0x8d2c 0x8dee pieza_40 Pierna encogida. 24 x 32 puntos, con mascara
+F 0x8d2c 2,6
+D 0x8dee 0x8e90 pieza_41 Pierna estirada de lado. 40 x 16 puntos, con mascara
+F 0x8dee 2,10
+D 0x8e90 0x8f12 pieza_42 Pierna a media altura. 32 x 16 puntos, con mascara
+F 0x8e90 2,8
+D 0x8f12 0x8f54 pieza_43 Cintura. 16 x 16 puntos, con mascara
+F 0x8f12 2,4
+D 0x8f54 0x8f76 pieza_44 Pie. 16 x 8 puntos, con mascara
+F 0x8f54 2,4
+D 0x8f76 0x9068 pieza_45 Pierna de apoyo. 24 x 40 puntos, con mascara
+F 0x8f76 2,6
+D 0x9068 0x908a pieza_46 Punta del pie. 16 x 8 puntos, con mascara
+F 0x9068 2,4
+D 0x908a 0x90cc pieza_47 Bota estirada. 32 x 8 puntos, con mascara
+F 0x908a 2,8
+D 0x90cc 0x90ee pieza_48 Tacon. 16 x 8 puntos, con mascara
+F 0x90cc 2,4
+D 0x90ee 0x9150 pieza_49 Piernas del luchador, cadera. 24 x 16 puntos, con mascara
+F 0x90ee 2,6
+D 0x9150 0x91d2 pieza_4A Piernas del luchador 1. 32 x 16 puntos, con mascara
+F 0x9150 2,8
+D 0x91d2 0x92d4 pieza_4B Piernas del luchador de rodillas. 32 x 32 puntos, con mascara
+F 0x91d2 2,8
+D 0x92d4 0x9336 pieza_4C Piernas del luchador 2. 24 x 16 puntos, con mascara
+F 0x92d4 2,6
+D 0x9336 0x93b8 pieza_4D Piernas del luchador 3. 32 x 16 puntos, con mascara
+F 0x9336 2,8
+D 0x93b8 0x941a pieza_4E Cabeza con cresta. 24 x 16 puntos, con mascara
+F 0x93b8 2,6
+D 0x941a 0x949c pieza_4F Brazos del luchador. 32 x 16 puntos, con mascara
+F 0x941a 2,8
+D 0x949c 0x955e pieza_50 Torso del pistolero. 24 x 32 puntos, con mascara
+F 0x949c 2,6
+D 0x955e 0x95a0 pieza_51 Punio del pistolero. 16 x 16 puntos, con mascara
+F 0x955e 2,4
+D 0x95a0 0x95d2 pieza_52 Cabeza de espaldas. 24 x 8 puntos, con mascara
+F 0x95a0 2,6
+D 0x95d2 0x9694 pieza_53 Torso con el brazo en alto. 32 x 24 puntos, con mascara
+F 0x95d2 2,8
+D 0x9694 0x9756 pieza_54 Torso encajando. 24 x 32 puntos, con mascara
+F 0x9694 2,6
+D 0x9756 0x97b8 pieza_55 Cuello. 24 x 16 puntos, con mascara
+F 0x9756 2,6
+D 0x97b8 0x985a pieza_56 Hombros del pistolero. 40 x 16 puntos, con mascara
+F 0x97b8 2,10
+D 0x985a 0x98bc pieza_57 Pistola en la mano. 24 x 16 puntos, con mascara
+F 0x985a 2,6
+D 0x98bc 0x991e pieza_58 Pistola. 24 x 16 puntos, con mascara
+F 0x98bc 2,6
+D 0x991e 0x9960 pieza_59 Porra. 16 x 16 puntos, con mascara
+F 0x991e 2,4
+D 0x9960 0x99c2 pieza_5A Muslos del pistolero. 24 x 16 puntos, con mascara
+F 0x9960 2,6
+D 0x99c2 0x9a44 pieza_5B Piernas del pistolero 1. 32 x 16 puntos, con mascara
+F 0x99c2 2,8
+D 0x9a44 0x9b06 pieza_5C Pierna del pistolero. 24 x 32 puntos, con mascara
+F 0x9a44 2,6
+D 0x9b06 0x9b68 pieza_5D Muslos del pistolero 2. 24 x 16 puntos, con mascara
+F 0x9b06 2,6
+D 0x9b68 0x9bea pieza_5E Piernas del pistolero 2. 32 x 16 puntos, con mascara
+F 0x9b68 2,8
+D 0x9bea 0x9cdc pieza_5F Luchador de rodillas, piernas. 40 x 24 puntos, con mascara
+F 0x9bea 2,10
+D 0x9cdc 0x9d9e pieza_60 Torso del luchador. 24 x 32 puntos, con mascara
+F 0x9cdc 2,6
+D 0x9d9e 0x9dc0 pieza_61 Punio del luchador. 8 x 16 puntos, con mascara
+F 0x9d9e 2,2
+D 0x9dc0 0x9e82 pieza_62 Torso del luchador, golpe alto. 24 x 32 puntos, con mascara
+F 0x9dc0 2,6
+D 0x9e82 0x9ec4 pieza_63 Punio del luchador, golpe alto. 16 x 16 puntos, con mascara
+F 0x9e82 2,4
+D 0x9ec4 0x9fc6 pieza_64 Torso del luchador, golpe medio. 32 x 32 puntos, con mascara
+F 0x9ec4 2,8
+D 0x9fc6 0xa008 pieza_65 Punio del luchador, golpe medio. 16 x 16 puntos, con mascara
+F 0x9fc6 2,4
+D 0xa008 0xa02a pieza_66 Cabeza del luchador. 16 x 8 puntos, con mascara
+F 0xa008 2,4
+D 0xa02a 0xa11c pieza_67 Torso del luchador, encaja arriba. 40 x 24 puntos, con mascara
+F 0xa02a 2,10
+D 0xa11c 0xa13e pieza_68 Melena. 16 x 8 puntos, con mascara
+F 0xa11c 2,4
+D 0xa13e 0xa200 pieza_69 Torso del luchador, encaja abajo. 32 x 24 puntos, con mascara
+F 0xa13e 2,8
+D 0xa200 0xa232 pieza_6A Bomba lejos 1. 24 x 8 puntos, con mascara
+F 0xa200 2,6
+D 0xa232 0xa264 pieza_6B Bomba lejos 2. 24 x 8 puntos, con mascara
+F 0xa232 2,6
+D 0xa264 0xa296 pieza_6C Bomba 3. 24 x 8 puntos, con mascara
+F 0xa264 2,6
+D 0xa296 0xa2c8 pieza_6D Bomba 4. 24 x 8 puntos, con mascara
+F 0xa296 2,6
+D 0xa2c8 0xa2fa pieza_6E Bomba 5. 24 x 8 puntos, con mascara
+F 0xa2c8 2,6
+D 0xa2fa 0xa35c pieza_6F Estallido 1. 16 x 24 puntos, con mascara
+F 0xa2fa 2,4
+D 0xa35c 0xa3be pieza_70 Estallido 2. 16 x 24 puntos, con mascara
+F 0xa35c 2,4
+D 0xa3be 0xa420 pieza_71 Estallido 3. 16 x 24 puntos, con mascara
+F 0xa3be 2,4
+D 0xa420 0xa482 pieza_72 Estrella grande. 24 x 16 puntos, con mascara
+F 0xa420 2,6
+D 0xa482 0xa4c4 pieza_73 Estrella. 16 x 16 puntos, con mascara
+F 0xa482 2,4
+D 0xa4c4 0xa536 pieza_74 FASE. 56 x 8 puntos, con mascara
+F 0xa4c4 2,14
+D 0xa536 0xa548 pieza_75 1. 8 x 8 puntos, con mascara
+F 0xa536 2,2
+D 0xa548 0xa55a pieza_76 2. 8 x 8 puntos, con mascara
+F 0xa548 2,2
+D 0xa55a 0xa56c pieza_77 3. 8 x 8 puntos, con mascara
+F 0xa55a 2,2
+D 0xa56c 0xa6ae pieza_78 Piernas del gigante. 40 x 32 puntos, con mascara
+F 0xa56c 2,10
+D 0xa6ae 0xa710 pieza_79 Pies del gigante. 48 x 8 puntos, con mascara
+F 0xa6ae 2,12
+D 0xa710 0xa742 pieza_7A Muslo del gigante. 24 x 8 puntos, con mascara
+F 0xa710 2,6
+D 0xa742 0xa884 pieza_7B Piernas del gigante 2. 40 x 32 puntos, con mascara
+F 0xa742 2,10
+D 0xa884 0xa8d6 pieza_7C Muslos del gigante, salto. 40 x 8 puntos, con mascara
+F 0xa884 2,10
+D 0xa8d6 0xa938 pieza_7D Pierna del gigante, salto. 48 x 8 puntos, con mascara
+F 0xa8d6 2,12
+D 0xa938 0xa98a pieza_7E Pierna del gigante, salto 2. 40 x 8 puntos, con mascara
+F 0xa938 2,10
+D 0xa98a 0xa9cc pieza_7F Rodillas del gigante. 32 x 8 puntos, con mascara
+F 0xa98a 2,8
+D 0xa9cc 0xaa8e pieza_80 Cabeza del gigante. 32 x 24 puntos, con mascara
+F 0xa9cc 2,8
+D 0xaa8e 0xab30 pieza_81 Torso del gigante. 40 x 16 puntos, con mascara
+F 0xaa8e 2,10
+D 0xab30 0xacb2 pieza_82 Gigante cubriendose. 48 x 32 puntos, con mascara
+F 0xab30 2,12
+D 0xacb2 0xad04 pieza_83 Cintura del gigante. 40 x 8 puntos, con mascara
+F 0xacb2 2,10
+D 0xad04 0xae46 pieza_84 Gigante de frente. 32 x 40 puntos, con mascara
+F 0xad04 2,8
+D 0xae46 0xaf88 pieza_85 Gigante encogido. 32 x 40 puntos, con mascara
+F 0xae46 2,8
+D 0xaf88 0xafca pieza_86 Mano del gigante. 16 x 16 puntos, con mascara
+F 0xaf88 2,4
+D 0xafca 0xafec pieza_87 Punio del gigante. 8 x 16 puntos, con mascara
+F 0xafca 2,2
+D 0xafec 0xb04e pieza_88 Cabeza del gigante, golpe. 24 x 16 puntos, con mascara
+F 0xafec 2,6
+D 0xb04e 0xb140 pieza_89 Brazos del gigante, golpe corto. 40 x 24 puntos, con mascara
+F 0xb04e 2,10
+D 0xb140 0xb292 pieza_8A Gigante con el brazo estirado. 56 x 24 puntos, con mascara
+F 0xb140 2,14
+D 0xb292 0xb314 pieza_8B Cintura del gigante 2. 32 x 16 puntos, con mascara
+F 0xb292 2,8
+D 0xb314 0xb406 pieza_8C Gigante de lado. 24 x 40 puntos, con mascara
+F 0xb314 2,6
+D 0xb406 0xb448 pieza_8D Punio del gigante 2. 16 x 16 puntos, con mascara
+F 0xb406 2,4
+D 0xb448 0xb47a pieza_8E Fogonazo 1. 24 x 8 puntos, con mascara
+F 0xb448 2,6
+D 0xb47a 0xb4ac pieza_8F Fogonazo 2. 24 x 8 puntos, con mascara
+F 0xb47a 2,6
+D 0xb4ac 0xb4de pieza_90 Fogonazo 3. 24 x 8 puntos, con mascara
+F 0xb4ac 2,6
+D 0xb4de 0xb500 pieza_91 Bala. 16 x 8 puntos, con mascara
+F 0xb4de 2,4
+B 0x6f54 ===== LAS PIEZAS ===== Alto en lineas, ancho en caracteres (bit 4: con mascara) y sus lineas
+B 0xb500 Un trozo de la rutina de los sonidos (la de 0xD31D) ensamblada para otro sitio, 0xD77A, y para otro ordenador: donde esta llama a la
+B 0xb500 BIOS del MSX, aqui escribe en los puertos 0xF4xx y 0xF6xx, que es como se habla con el chip de sonido en un Amstrad CPC
+D 0xb500 0xb5a4 restoAmstrad Codigo que nadie llama, cortado a la mitad por el principio del programa
+F 0xb500 16

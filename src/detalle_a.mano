@@ -1,0 +1,105 @@
+# Primera parte: comentarios de instruccion que completan los de programa_a.mano.
+C 0xB635 da la vuelta cada 256
+C 0xB648 a empezar la fase otra vez
+C 0xB6FD ya no quedan bolas que pintar
+C 0xB702 una menos
+C 0xB815 la altura nueva
+C 0xB82D.2 una fila mas y sigue la misma accion
+C 0xB865.2 columna
+C 0xB8B5.3 a cuantas columnas de la 64
+C 0xB8EC.2 64 menos lo que los separa
+C 0xBA6C ocho columnas por delante del borde izquierdo
+C 0xBADB.1 2.816 bytes: once filas
+C 0xBAE7.1 once filas de 32
+C 0xBB5C a los cuatro bits de arriba
+C 0xBB78.1 2.816 bytes
+C 0xBBD7 acaba de pasar por cero
+C 0xBBE7.2 de cero a nueve
+C 0xBBF9.1 pasaba por cero
+C 0xBC0E.3 las decenas de segundo, a cinco
+C 0xBC23.1 no quedaban minutos
+C 0xBCB3.3 suma las centenas
+C 0xBCBC.1 diez menos
+C 0xBCC0.3 los millares y el acarreo
+C 0xBCC9.3 solo el acarreo
+C 0xBCD4.3 y solo el acarreo: detras no hay mas cifras
+C 0xBD8B.3 pulsada: vuelve con su numero
+C 0xBD8B.5 las 80 miradas: otra vez
+C 0xBF19.1 tres
+C 0xBF26.1 salta sus cinco datos
+C 0xBF4C.1 dos bytes por tipo
+C 0xC180.1 0, 1, 2 o 3
+C 0xC1D7 el reloj de refresco del Z80 hace de azar
+C 0xC1E7.2 de 0 a 15
+C 0xC282.2 la figura del principio
+C 0xC28A sube o cae desde la linea que dice su ficha
+C 0xC306.2 el primer tiro, a la vuelta siguiente
+C 0xC377.1 linea 38
+C 0xC397.1 al reves
+C 0xC3A5 cuatro columnas por detras
+C 0xC405.2 su columna
+C 0xC40B y su altura
+C 0xC414 su primera figura
+C 0xC419 y donde cae en la ventana
+C 0xC46C.2 nueve columnas de margen
+C 0xC49A 0, 1, 2 o 3
+C 0xC4D2.2 el 8 pasa a ser el 7
+C 0xC4DB.3 0 o 1
+C 0xC520.3 el byte bajo: de lejos da la vuelta
+C 0xC53E los guarda dentro del propio programa
+C 0xC590 mas donde esta el
+C 0xC5B7.1 la altura de la ficha mas la de la fila
+C 0xC5E5 16 bytes por ficha
+C 0xC61D de 0 a 7
+C 0xC624.2 de momento, de pie
+C 0xC62D las tres figuras de agachado: 23, 26 y 29
+C 0xC63C.2 agachado
+C 0xC650.2 agachado o de pie
+C 0xC6B8 de 0 a 14
+C 0xC6CF de 0 a 5
+C 0xC6D9.3 un golpe por encima de la linea 43 le pasa por encima
+C 0xC74F la estrella
+C 0xC76C lo que le queda
+C 0xC801.1 cinco columnas a su izquierda
+C 0xC801.3 linea 40
+C 0xC811.1 0 o 1
+C 0xC825 dos bytes por accion
+C 0xCB0B por la columna de la bala menos la suya
+C 0xCB23 la 19
+C 0xCB28.1 x 2
+C 0xCB58 a la linea de encima
+C 0xCB59.4 mas la linea de la figura
+C 0xCEDC.1 48 bytes
+C 0xCF47 ancho
+C 0xCF47.2 alto
+C 0xCF47.4 columna
+C 0xCF47.6 y linea
+C 0xCF53 y donde se guarda
+C 0xCF69.1 donde se guardo
+C 0xCF6F.3 columna y linea
+C 0xCF6F.7 alto y ancho
+C 0xCFA5.1 4.159 bytes
+C 0xD010 en que columna toca
+C 0xD010.4 la linea
+C 0xD010.6 lo que se le suma a la columna
+C 0xD010.8 el numero de bloque
+C 0xD026.1 dos bytes por bloque
+C 0xD034 el principio del bloque
+C 0xD055 la que entra mas la suya
+C 0xD05F y la linea
+C 0xD06F.7 a la derecha, su ancho
+C 0xD06F.16 y hacia abajo, su alto
+C 0xD09A.8 el alto
+C 0xD09A.12 dos columnas por caracter
+C 0xD0DB.2 dos bytes por caracter: dibujo y mascara
+C 0xD0E1 lineas por ancho
+C 0xD101 DE, el primer byte: detras del alto y el ancho
+C 0xD10C.1 dos columnas por byte
+C 0xD10C.5 x 8
+C 0xD120 mas el principio del bufer
+C 0xD18B.5 lo que queda para el byte siguiente
+C 0xD197.4 a la linea siguiente; lo escribe 0xD17A
+C 0xD1B1 cada rld mete medio byte por la derecha y saca otro por la izquierda, que pasa al byte de al lado
+C 0xD2AF.4 el ancho lo escribe 0xD2A2
+C 0xD2AF.5 y el paso, 0xD29E
+C 0xD313.1 cuatro giros: las dos mitades, cambiadas

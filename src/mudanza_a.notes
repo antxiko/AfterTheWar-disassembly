@@ -1,0 +1,15 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0xdc0f ===== AFTER THE WAR: LA MUDANZA (CARA A) =====
+B 0xdc0f Lleva cada parte a su sitio y arranca. Viaja en A3, detras de su traslado, y se ejecuta aqui, en el primer byte libre detras del juego.
+B 0xdc0f La cuenta esta mal: el fichero trae 0x1C0F bytes de programa y aqui se copian 0x1E84. La copia sigue de largo y se escribe encima de estas
+B 0xdc0f mismas instrucciones. Al llegar al 0xED del ldir de 0xDC18 le pone lo que hay en 0xA509, un 0x80 que ha quedado alli de cargar A2; el ldir
+B 0xdc0f pasa a ser un add a,b y un or b, la copia se para sola y el programa sigue. Con otro numero en ese byte no arrancaria.
+L 0xdc0f mudanza
+C 0xdc0f el resto de A3
+C 0xdc12 a 0xC000
+C 0xdc15 0x275 mas de los que hay
+C 0xdc18 se borra a si mismo
+C 0xdc1a lo que A2 dejo en la direccion 0
+C 0xdc1d a 0x8000: ya se puede pisar el BASIC
+C 0xdc25 la BIOS, otra vez en la pagina 0. El juego se busca la RAM de la 1 al arrancar
+C 0xdc2b al programa de la primera parte

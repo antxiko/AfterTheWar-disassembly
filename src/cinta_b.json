@@ -1,0 +1,88 @@
+{
+ "version": [
+  1,
+  21
+ ],
+ "blocks": [
+  {
+   "id": 53,
+   "head": "5453582e5249505045522020202020200f0000006d616b655453582076302e382e3162",
+   "info": "META TSX.RIPPER = makeTSX v0.8.1b"
+  },
+  {
+   "id": 53,
+   "head": "5453582e4c4f414420202020202020200900000052554e224341533a22",
+   "info": "META TSX.LOAD = RUN\"CAS:\""
+  },
+  {
+   "id": 53,
+   "head": "544f5345432e4e414d452020202020204900000041667465722074686520576172202831393839292844696e616d696320536f667477617265292845532928536964652042295b215d5b52554e274341532d275d5b76302e382e31625d",
+   "info": "META TOSEC.NAME = After the War (1989)(Dinamic Software)(ES)(Side B)[!][RUN'CAS-'][v0.8.1b]"
+  },
+  {
+   "id": 50,
+   "head": "4d0009001641667465722054686520576172202873696465204229010744696e616d6963020744696e616d696303043139383904026573050467616d6506012d07012d080a4a6577656c2063617365",
+   "info": "ARCHIVE 0x00=After The War (side B) | 0x01=Dinamic | 0x02=Dinamic | 0x03=1989 | 0x04=es | 0x05=game | 0x06=- | 0x07=- | 0x08=Jewel case"
+  },
+  {
+   "id": 75,
+   "head": "6804e402657cc905e4022454",
+   "info": "KCS  pause=1128ms pilot=31845x740T bit0=1481T bit1=740T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "7007c302fe1d8705c3022454",
+   "info": "KCS  pause=1904ms pilot=7678x707T bit0=1415T bit1=707T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "6904e702707cce05e7022454",
+   "info": "KCS  pause=1129ms pilot=31856x743T bit0=1486T bit1=743T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0803c602ff1d8d05c6022454",
+   "info": "KCS  pause=776ms pilot=7679x710T bit0=1421T bit1=710T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "6804e7027d7cce05e7022454",
+   "info": "KCS  pause=1128ms pilot=31869x743T bit0=1486T bit1=743T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0b03c502fe1d8b05c5022454",
+   "info": "KCS  pause=779ms pilot=7678x709T bit0=1419T bit1=709T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "6b04e7027d7cce05e7022454",
+   "info": "KCS  pause=1131ms pilot=31869x743T bit0=1486T bit1=743T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0d03c602fe1d8d05c6022454",
+   "info": "KCS  pause=781ms pilot=7678x710T bit0=1421T bit1=710T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "6c04e802757cd005e8022454",
+   "info": "KCS  pause=1132ms pilot=31861x744T bit0=1488T bit1=744T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0803c702fe1d8e05c7022454",
+   "info": "KCS  pause=776ms pilot=7678x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "6b04e902817cd205e9022454",
+   "info": "KCS  pause=1131ms pilot=31873x745T bit0=1490T bit1=745T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  },
+  {
+   "id": 75,
+   "head": "0000c702ff1d8e05c7022454",
+   "info": "KCS  pause=0ms pilot=7679x711T bit0=1422T bit1=711T zpulses=2 opulses=4 lead=1b/0 trail=2b/1 LSb"
+  }
+ ]
+}

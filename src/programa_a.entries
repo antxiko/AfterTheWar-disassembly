@@ -1,0 +1,34 @@
+0xB5A4  # adonde salta la mudanza (0xDC2B)
+!tabla 0xBF92 4  # las rutinas de los cuatro tipos de enemigo: 0xBF4A saca la suya con el tipo y salta con jp (hl)
+0xD34D  # 0xD31D la escribe en el call de la interrupcion (0xD6EC): la musica y los efectos
+0xD6DD  # la interrupcion: 0xD5CE escribe un jp aqui en 0x4141
+0xDB37  # 0xD5B5 pone un jp aqui en el gancho 0xFEE4 (lo que hace el rst 0x18)
+# lo de la biblioteca que este programa no llama; esta entero porque la biblioteca viaja entera
+0xD46E  # pinta una pieza a la pantalla o al bufer (0xD4F5): nadie la llama
+0xD4F5  # la otra rama de 0xD46E: al bufer
+0xD52D  # copiar una linea: 0xD4F5 la escribe en el call de 0xD521
+0xD535  # llenar una linea: 0xD4F0 la escribe en el call de 0xD521
+0xD574  # VPEEK: nadie la llama
+0xD6C9  # la vuelta al BASIC que tenia la biblioteca, cortada por el programa nuevo de 0xD69C
+0xD6DA  # jp 0x409B: codigo suelto entre dos rutinas, sin camino de llegada
+0xD79C  # color del borde: nadie la llama
+0xD7A4  # color del fondo de las letras: nadie la llama
+0xD7AC  # tinta: nadie la llama
+0xD84F  # INKEY: nadie la llama
+0xD872  # azar entre dos numeros: nadie la llama
+0xD893  # DOKE: nadie la llama
+0xD89A  # que letras admite INPUT, hexadecimal (0xD8CD)
+0xD8AF  # lo mismo, decimal (0xD8C3)
+0xD8C3  # INPUT de un numero: nadie la llama
+0xD8CD  # INPUT en hexadecimal: nadie la llama
+0xD8D7  # INPUT de un texto: nadie la llama
+0xD913  # que letras admite INPUT: cualquiera (0xD8D7)
+0xD97B  # multiplicar: solo la usa INPUT
+0xD992  # dividir: solo la usa 0xD872
+0xD9C0  # dividir un byte: nadie la llama
+0xDA50  # PRINT de un byte: nadie la llama
+0xDA53  # PRINT de un entero: nadie la llama
+0xDAE4  # 0xDAE3 jp (hl): ceros de delante fuera
+0xDAF1  # 0xDAE3 jp (hl): se imprime siempre
+0xDAF4  # 0xDAE3 jp (hl): ceros de delante como espacios
+0xDB0F  # PRINT del texto que va detras de la llamada: nadie la llama

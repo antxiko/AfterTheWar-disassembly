@@ -1,0 +1,1 @@
+0x4000 0x42B0  tabla de interrupciones, variables y colores del marcador: el jp 0x409B de la biblioteca cae aqui y no es codigo

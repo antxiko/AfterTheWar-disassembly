@@ -1,0 +1,172 @@
+# Lo que la segunda parte tiene igual que la primera, instruccion a instruccion, con sus direcciones.
+L 0xbca1 pinta_colores
+B 0xbca1 Cada color, a las ocho lineas de su caracter. DE, los colores, con el formato del Spectrum; HL, la VRAM; BC, cuantos
+C 0xbca1 un ret detras de poner la direccion: 0xD63E solo la coloca
+C 0xbcac y la instruccion que habia
+L 0xbcb1 pinta_color
+C 0xbcb2 al del MSX
+C 0xbcb9 ocho lineas
+L 0xbcbb pinta_color_linea
+L 0xbcc8 color_spectrum
+B 0xbcc8 Del byte de color del Spectrum (brillo en el bit 6, fondo en los bits 3 a 5 y tinta en los 0 a 2) al del MSX
+C 0xbcca el fondo
+C 0xbcd1 la tabla, dos bytes por color: normal y con brillo
+L 0xbcd4 color_spectrum_fondo
+C 0xbcda con brillo, el segundo
+L 0xbce0 color_spectrum_tinta
+C 0xbce1 ahora la tinta
+L 0xbce8 color_spectrum_busca
+L 0xbcf4 color_spectrum_junta
+C 0xbcf5 la tinta, arriba
+L 0xbcfd color_spectrum_fin
+L 0xbd3b escribe_texto
+B 0xbd3b HL, un texto: fila, columna y letras hasta un 0
+L 0xbd45 escribe_texto_letra
+B 0xcd52 ===== GUARDAR Y REPONER LO QUE TAPAN LAS FIGURAS =====
+L 0xcd52 guarda_fondo
+C 0xcd56 una lista desde 0x6466: medidas, sitio en la ventana y donde se ha guardado
+C 0xcd6e copia el rectangulo a partir de 0x42B0
+L 0xcd78 deshace
+B 0xcd78 Repone los rectangulos del ultimo al primero
+C 0xcd80 un cero: no quedan
+C 0xcda2 y lo guardado, desde 0x42B0
+L 0xcdad prepara_pantalla
+L 0xcdb4 borra_bufer
+C 0xcdb4 104 lineas de 40 bytes
+L 0xcdc2 corre_decorado
+B 0xcdc2 Una columna mas: pinta lo que entra por la derecha y corre el bufer entero cuatro puntos a la izquierda
+C 0xcdc5 el final
+C 0xcdcf hay un gigante
+C 0xcdd2 lo que toca en esta columna
+C 0xcdd6 una mas
+C 0xcddd hasta tener llena la ventana no corre: se va pintando mas a la derecha
+L 0xcde6 corre_decorado_ya
+L 0xcdea compara_hl_de
+C 0xcdea HL menos DE, sin cambiar HL
+L 0xcdf0 decorado_siguiente
+C 0xce03 no le toca todavia
+C 0xce18 cuantas piezas tiene
+L 0xce1e decorado_pieza
+L 0xce20 decorado_pieza_2
+C 0xce21 columna
+C 0xce23 linea
+C 0xce25 veces en horizontal
+C 0xce28 y en vertical
+C 0xce37 una sola vez
+C 0xce3a lo que avanza por cada repeticion: su ancho y su alto
+L 0xce3d decorado_repite_v
+L 0xce3f decorado_repite_h
+L 0xce61 decorado_pieza_sig
+L 0xce75 medidas_pieza
+C 0xce75 D, el alto en lineas; E, el ancho en columnas
+L 0xce95 pieza_recortada
+B 0xce95 Medidas de la pieza A, recortadas a las 104 lineas. Devuelve B, el alto; C, el ancho; DE, sus bytes; y A = 0 si no se ve
+C 0xce9d empieza dentro
+C 0xcea2 y acaba dentro
+C 0xcea3 hasta el borde de abajo
+L 0xcea8 pieza_por_arriba
+C 0xcead nada
+L 0xceaf pieza_salta_lineas
+C 0xceb0 las lineas que hay que saltar
+C 0xceb5 con mascara, el doble de bytes por linea
+L 0xcebd pieza_salta_lineas_2
+C 0xcec7 empieza en la linea 0
+L 0xced1 pieza_2
+C 0xced8 alto en lineas
+C 0xceda ancho en caracteres; el bit 4 dice que lleva mascara
+L 0xcf52 sitio_en_bufer
+B 0xcf52 H, la linea; L, la columna. Devuelve HL = 0x4AB0 + linea x 40 + columna / 2
+C 0xcf5c x 8
+C 0xcf5e y x 32
+L 0xcf6a guarda_rectangulo
+C 0xcf6a 0xEB, ex de,hl: del bufer al almacen
+L 0xcf6e repone_rectangulo
+C 0xcf6e un nop: del almacen al bufer
+L 0xcf6f copia_rectangulo
+C 0xcf6f la primera instruccion de cada linea
+C 0xcf77 en columna impar ocupa un caracter mas
+L 0xcf7c copia_rectangulo_2
+C 0xcf84 el paso a la linea siguiente
+C 0xcf87 40 menos el ancho, menos 30: los ldi que se saltan
+C 0xcf8b entra en la fila de diez ldi segun el ancho
+L 0xcf97 copia_rectangulo_linea
+C 0xcf97 la escribe 0xCF6F
+C 0xcf98 la direccion, 0xCF91
+L 0xcfba pinta_pieza
+B 0xcfba Una pieza del decorado, sin mascara: tapa lo que hay
+C 0xcfbc en columna par, copia bytes enteros
+L 0xcfc7 pinta_pieza_medio
+C 0xcfc7 en columna impar, corrida cuatro puntos
+L 0xcfca pinta_pieza_medio_byte
+C 0xcfcc medio byte
+C 0xcfd1 junta la mitad de antes con la de ahora
+C 0xcfdd el ultimo medio byte
+L 0xcfea pinta_pieza_medio_sig
+L 0xcfee corre_bufer
+B 0xcfee Las 104 lineas, cuatro puntos a la izquierda: cuarenta rld por linea, desde el final
+L 0xcff7 corre_bufer_linea
+C 0xcff7 por la derecha entran ceros
+L 0xd07f vuelca
+B 0xd07f El bufer a la pantalla: trece filas de 32 caracteres. Los colores no se tocan: en la ventana son siempre gris sobre negro
+C 0xd088 trece filas
+C 0xd08a 40 bytes de una linea a la de abajo
+L 0xd08e vuelca_fila
+C 0xd098 ocho lineas mas abajo
+C 0xd0a0 256 bytes de VRAM mas alla
+L 0xd0bb vuelca_caracteres
+C 0xd0bb direccion de escritura
+C 0xd0c5 32 caracteres
+L 0xd0c7 vuelca_caracter
+C 0xd0c8 ocho lineas
+L 0xd0ec pinta_pieza_mascara
+B 0xd0ec Una pieza con mascara. Lee los bytes con la pila: E, el dibujo; D, la mascara
+C 0xd0ec por eso no puede entrar la interrupcion
+C 0xd0f5 en columna impar, por 0xD123
+C 0xd0fe el ancho, dentro del bucle
+L 0xd107 pinta_mascara_byte
+C 0xd109 deja lo que la mascara permite
+C 0xd10a y encima el dibujo
+L 0xd119 pinta_mascara_sig
+L 0xd11b pinta_mascara_fin
+L 0xd123 pinta_mascara_medio
+C 0xd123 la tabla que da la vuelta a los dos medios bytes
+L 0xd139 pinta_mascara_medio_linea
+L 0xd13a pinta_mascara_medio_byte
+C 0xd13b E, el dibujo; D, la mascara. Cada uno pasa por IXL, el byte bajo de IX
+C 0xd13e el dibujo, con las mitades cambiadas
+C 0xd143 y la mascara
+C 0xd149 cambia solo el medio byte de la derecha
+C 0xd154 y en el siguiente, el de la izquierda
+L 0xd167 pinta_mascara_medio_sig
+L 0xd16c tabla_medio_byte
+C 0xd16c en 0x6300, cada byte con sus dos mitades cambiadas
+L 0xd16f tabla_medio_byte_uno
+B 0xd18e ===== LOS SONIDOS =====
+B 0xd18e No hay musica. La interrupcion lleva dos voces, A y B; cada una lee su lista: registro y valor para el PSG, y lo que hay que esperar.
+L 0xd18e prepara_sonidos
+C 0xd18e la voz A, callada
+C 0xd194 la B, a poner a cero los tres volumenes
+C 0xd1a1 el mezclador
+C 0xd1a6 la rutina que llama la interrupcion
+L 0xd1be sonidos_cuadro
+C 0xd1be la voz A
+L 0xd1cd voz_a
+C 0xd1ce 0xFF: acabada
+C 0xd1d4 un 0xFF detras de los registros acaba
+C 0xd1d8 bit 7: el byte siguiente son los cuadros de espera
+L 0xd1e2 voz_a_pausa
+C 0xd1e2 bit 6: una espera aqui mismo, sin salir. Ningun sonido la usa
+L 0xd1e9 voz_a_pausa_bucle
+L 0xd1ee voz_b
+C 0xd1f1 y la voz B, igual
+L 0xd200 voz_b_lee
+C 0xd201 0xFF: acabada
+L 0xd215 voz_b_pausa
+L 0xd21c voz_b_pausa_bucle
+L 0xd221 voz_b_fin
+L 0xd225 registros_psg
+B 0xd225 Los pares de registro y valor, hasta un numero de 16 en adelante
+C 0xd22a el 15 es el mezclador: lo que se conserva y lo que se pone
+L 0xd23d registro_psg
+C 0xd23e WRTPSG
+L 0xd077 espera_fija_bucle

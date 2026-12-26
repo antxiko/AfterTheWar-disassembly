@@ -1,0 +1,2 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+D 0xc8d6 0xc8d8 sobra El ultimo byte de A1 y el de A2: cada fichero trae uno mas de los 16.384 que se copian

@@ -1,0 +1,38 @@
+0xB3B0  # adonde salta la mudanza (0xDD0C)
+!tabla 0xBF22 5  # las rutinas de los cinco tipos de enemigo: 0xBF0A saca la suya con el tipo y salta con jp (hl)
+0xB772  # 0xB3FF la escribe en el call de la interrupcion (0xD7C9): el disparo del jugador y el sonido
+0xD1BE  # 0xD18E la escribe en el call de la interrupcion: la musica y los efectos
+0xD7DB  # 0xD4A8 la escribe en el call de la interrupcion: un ret, silencio
+0xD7BA  # la interrupcion: 0xD6A7 escribe un jp aqui en 0x4141
+0xDC1B  # 0xD692 pone un jp aqui en el gancho 0xFEE4 (lo que hace el rst 0x18)
+0xD074  # espera de 4.000 vueltas, como la de la primera parte (0xD22D): aqui nadie la llama
+0xBC85  # el final de una rutina de la primera parte (0xBAC1): un resto, nadie salta aqui
+# lo de la biblioteca que este programa no llama; esta entero porque la biblioteca viaja entera
+0xD5D2  # la otra rama de 0xD46E: al bufer
+0xD60A  # copiar una linea: 0xD5D2 la escribe en el call de 0xD5FE
+0xD612  # llenar una linea: 0xD5CD la escribe en el call de 0xD5FE
+0xD651  # VPEEK: nadie la llama
+0xD7A6  # la vuelta al BASIC que tenia la biblioteca, cortada por el programa nuevo de 0xD779
+0xD7B7  # jp 0x409B: codigo suelto entre dos rutinas, sin camino de llegada
+0xD879  # color del borde: nadie la llama
+0xD881  # color del fondo de las letras: nadie la llama
+0xD889  # tinta: nadie la llama
+0xD92C  # INKEY: nadie la llama
+0xD94F  # azar entre dos numeros: nadie la llama
+0xD970  # DOKE: nadie la llama
+0xD977  # que letras admite INPUT, hexadecimal (0xD9AA)
+0xD98C  # lo mismo, decimal (0xD9A0)
+0xD9AA  # INPUT en hexadecimal: nadie la llama
+0xD9B4  # INPUT de un texto: nadie la llama
+0xD9F0  # que letras admite INPUT: cualquiera (0xD9B4)
+0xDA5F  # multiplicar: solo la usa INPUT
+0xDA76  # dividir: solo la usa 0xD94F
+0xDAA4  # dividir un byte: nadie la llama
+0xDB34  # PRINT de un byte: nadie la llama
+0xDB37  # PRINT de un entero: nadie la llama
+0xDBC8  # 0xDBC7 jp (hl): ceros de delante fuera
+0xDBD5  # 0xDBC7 jp (hl): se imprime siempre
+0xDBD8  # 0xDBC7 jp (hl): ceros de delante como espacios
+0xDBF3  # PRINT del texto que va detras de la llamada: nadie la llama
+0xD53F  # borrar una pieza (la 0xD462 de la primera parte): aqui nadie la llama
+0xD5CD  # la otra rama de 0xD53F: al bufer

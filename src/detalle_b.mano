@@ -1,0 +1,241 @@
+# Segunda parte: comentarios de instruccion que completan los de programa_b.mano.
+C 0xB408.2 48 bytes
+C 0xB45B un contador de un byte: da la vuelta cada 256
+C 0xB46C a empezar la fase otra vez
+C 0xB47E 3.328 bytes: trece filas
+C 0xB470 llegar al final
+C 0xB51B las unidades
+C 0xB51E las decenas
+C 0xB524 pasaba por cero
+C 0xB529 y las unidades vuelven a 9
+C 0xB54C sin mirar si pasa de 65.535
+C 0xB565.1 lo que queda, para la cifra siguiente
+C 0xB56F.1 una columna a la izquierda
+C 0xB596.1 70 bytes
+C 0xB5C5 en positivo
+C 0xB5CA de la ultima linea de un caracter a la primera del de debajo hay 249 bytes
+C 0xB5DC en que linea del caracter esta
+C 0xB605.3 una vida menos que pintar
+C 0xB624 las que le faltan
+C 0xB624.3 fila 16, columna 25
+C 0xB64A linea 88, columna 8
+C 0xB6D1 DE, su columna; HL, la que entra
+C 0xB6D6 a que distancia esta
+C 0xB710.1 y en las otras
+C 0xB72C guarda el lado
+C 0xB786 y todo como estaba
+C 0xB79C un cuadro menos de recarga
+C 0xB7B7 uno menos
+C 0xB7C2 uno menos
+C 0xB7E4 seis columnas menos la suya
+C 0xB813 de la 1 a la 62
+C 0xB83B columna
+C 0xB83F.1 linea
+C 0xB84A.1 en la 4, arriba del todo
+C 0xB861 de la 1 a la 62
+C 0xB866.1 por cual de los dos lados
+C 0xB874 catorce
+C 0xB874.2 el primero, el lanzamisiles del robot
+C 0xB886 a su izquierda
+C 0xB88B a su derecha
+C 0xB890.1 por encima
+C 0xB890.3 por debajo
+C 0xB8A0 acarreo: ha dado
+C 0xB8B4.3 y una columna a la izquierda
+C 0xB8E4.2 64 menos lo que los separa
+C 0xB944 32
+C 0xB949 trece
+C 0xB970 a la tabla de sprites, 0x1B00
+C 0xB99C ocho lineas: la pieza mide un caracter
+C 0xB9A7.3 0x1B00 con el bit de escribir
+C 0xB9BB por cuatro
+C 0xBA10 con el alto y el ancho en los parametros de la biblioteca
+C 0xBA47 otra vez la pantalla vacia
+C 0xBAB8 una pausa contra los rebotes
+C 0xBAEC una pausa contra los rebotes
+C 0xBC46 en positivo
+C 0xBC4E.1 249 bytes hasta el caracter de debajo
+C 0xBC70.1 en que linea del caracter esta
+C 0xBD15 2.560 bytes
+C 0xBD21.1 once filas de 32
+C 0xBD31.1 2.816 bytes: una fila mas de lo que pinto
+C 0xBD69 columna
+C 0xBD69.2 linea
+C 0xBD69.4 lo que avanza en columnas
+C 0xBD69.6 y en lineas
+C 0xBD7B.1 la columna nueva
+C 0xBD7F.1 sale por un lado: fuera
+C 0xBD83.2 la linea nueva
+C 0xBD88.1 toca el suelo: fuera
+C 0xBDA6 cubierto
+C 0xBDAE agachado
+C 0xBDAF.1 7, 8 o 9, por ocho
+C 0xBDFA clase
+C 0xBDFA.2 columna
+C 0xBDFA.4 linea
+C 0xBDFA.6 avance en columnas
+C 0xBDFA.8 y en lineas
+C 0xBE07 dieciseis
+C 0xBE10 columna
+C 0xBE10.2 linea
+C 0xBE1D 47 era la ultima de la llamarada
+C 0xBE1D.2 51, la del estallido en diagonal
+C 0xBE1D.4 54, la del fogonazo del soldado
+C 0xBE1D.6 57, la del otro fogonazo
+C 0xBE1D.8 76, la de la bola blanca
+C 0xBE1D.10 85, la de la chispa
+C 0xBE48.2 su primera figura
+C 0xBE48.5 y el lado
+C 0xBE62 figura
+C 0xBE62.2 columna
+C 0xBE62.4 linea
+C 0xBE76.1 columna, contada desde la de quien estalla
+C 0xBE76.4 y linea
+C 0xC14B.2 columna, blanco y primer disparo
+C 0xC170 sin el signo que marca que sube
+C 0xC19E.1 a ocho columnas o menos
+C 0xC1BB baja
+C 0xC1D7 con el bit 7: subiendo desde 30
+C 0xC209 32 mas su inclinacion
+C 0xC210 columna de la izquierda
+C 0xC210.2 linea de arriba
+C 0xC210.6 columna de la derecha
+C 0xC210.10 y linea de abajo
+C 0xC233 una columna antes de la que entra
+C 0xC241.1 por cuatro
+C 0xC25C el cuerpo
+C 0xC277 el piloto
+C 0xC28A la plancha
+C 0xC294 el lanzamisiles
+C 0xC2D3 dieciseis lineas mas arriba
+C 0xC2F5 el cuerpo deja de ser un blanco
+C 0xC302 en positivo: de 6 a 10 y mas
+C 0xC310.1 en la pila, como si no tuviera postura de patas
+C 0xC335 la postura siguiente
+C 0xC39C ahora no se mueve
+C 0xC3D0 sin andar
+C 0xC3F4 dos columnas hacia la izquierda
+C 0xC401 por ocho
+C 0xC42C todavia con patas
+C 0xC441 de la cuarta columna
+C 0xC441.5 a la dieciseis
+C 0xC44D desde la linea del cuerpo
+C 0xC44D.3 hasta la 96
+C 0xC497 veinte lineas mas abajo
+C 0xC497.4 y tres columnas a la derecha
+C 0xC4C9 columna de la izquierda
+C 0xC4C9.2 dieciseis lineas mas abajo
+C 0xC4C9.5 ocho columnas
+C 0xC4C9.11 y ocho lineas de alto
+C 0xC4DF un paso mas: del 3 al 0
+C 0xC509 cuatro explosiones
+C 0xC516.1 ni plancha, ni lanzamisiles
+C 0xC54B dieciseis lineas mas abajo
+C 0xC54E.1 y dos columnas a la izquierda
+C 0xC565 0x83: el misil ya casi esta cayendo
+C 0xC572 y el fogonazo, en la compuerta
+C 0xC584.1 cuanto retrocede
+C 0xC589 dos columnas menos
+C 0xC589.3 y ocho lineas mas abajo
+C 0xC598 columna de la izquierda
+C 0xC598.2 linea de arriba
+C 0xC598.4 dieciocho columnas
+C 0xC598.8 dieciseis lineas
+C 0xC5AA la postura siguiente
+C 0xC5DA.1 a la mitad: la barra tiene 32 lineas y el de la fase 3 aguanta 64
+C 0xC5EE veinte lineas mas arriba
+C 0xC627 levantado apunta hacia abajo (18); bajado, de frente (19)
+C 0xC641 lo que le falta por bajar
+C 0xC646 de la figura 18 en adelante
+C 0xC64E.3 veinticuatro lineas mas arriba
+C 0xC656.3 doce columnas
+C 0xC669 lo que avanza en columnas
+C 0xC669.2 y en lineas
+C 0xC669.4 desde donde sale: columnas
+C 0xC669.6 y lineas
+C 0xC710 una columna antes de la que entra
+C 0xC71F.1 lo que aguanta
+C 0xC72B.1 255: las patas no se rompen
+C 0xC72B.7 entre cuatro: el primer disparo, antes
+C 0xC746 por tres
+C 0xC7A7.2 dos columnas a la derecha
+C 0xC7A7.5 el platillo, 32 lineas mas abajo que la ficha
+C 0xC7C1 columna de la izquierda
+C 0xC7C1.3 ocho lineas mas abajo
+C 0xC7C1.7 diez columnas
+C 0xC7C1.11 hasta la linea 50
+C 0xC7E0.1 de la columna siguiente
+C 0xC7E4 desde la linea 50
+C 0xC7E4.4 seis columnas
+C 0xC7E4.7 hasta la 100
+C 0xC80C.3 32 lineas mas abajo
+C 0xC82E.2 diez
+C 0xC83F acarreo: no hay
+C 0xC869 en marcha
+C 0xC890 entre cuatro
+C 0xC897 solo el lado
+C 0xC8E5 al reves
+C 0xC9A9 mas el lado
+C 0xC9D8 columna de la izquierda
+C 0xC9D8.2 linea de arriba
+C 0xC9D8.5 seis columnas
+C 0xC9D8.8 hasta la linea 100
+C 0xCABE.1 conserva lo demas de su estado
+C 0xCABE.2 bit 7: dandose la vuelta, desde la primera postura
+C 0xCB04 el cuerpo
+C 0xCB0A y el canion
+C 0xCB67.1 un paso menos de inclinacion
+C 0xCB83 el signo de lo que los separa, al bit 6
+C 0xCBA6.2 a su sitio, los bits 3 y 4
+C 0xCBB8.3 los bits 3 y 4 del estado: la inclinacion
+C 0xCBC7.3 el bit 0, al 7
+C 0xCBF1.1 cuatro bytes por inclinacion
+C 0xCBF9.1 columna
+C 0xCBF9.3 linea
+C 0xCBF9.5 lo que avanza en columnas
+C 0xCBF9.7 y en lineas
+C 0xCC43.3 catorce lineas mas arriba
+C 0xCC43.6 sin pasar del techo
+C 0xCC4D.3 seis columnas
+C 0xCC4D.7 dieciseis lineas mas abajo
+C 0xCC9F.1 seis
+C 0xCC9F.2 menos el ancho
+C 0xCC9F.3 menos la suya
+C 0xCCA6.1 mas la de la figura
+C 0xCCAE a la linea de encima
+C 0xCCAF.4 mas la linea de la figura
+C 0xCCB8.2 la linea en la que cae
+C 0xCCBE.1 94
+C 0xCD39.1 64 bytes
+C 0xCD45.1 40 bytes
+C 0xCDF3 en que columna toca
+C 0xCDF3.4 siempre desde la linea 0
+C 0xCDF3.5 numero de bloque
+C 0xCE07.1 dos bytes por bloque
+C 0xCE82.2 el alto
+C 0xCE82.4 el ancho en caracteres
+C 0xCE82.6 dos columnas por caracter
+C 0xCEE1.1 sin el bit, para quien la pinte
+C 0xCEE6.1 lo cambia en la propia pieza
+C 0xCF03 la mitad, por arriba si es impar
+C 0xCF0C.1 el de la otra punta
+C 0xCF0C.3 cambiados
+C 0xD0F1.1 columna par o impar
+C 0xD17E ocho bits
+C 0xD260 y otra
+C 0xD273 la figura que toca
+C 0xD28B baja
+C 0xD2BA lo que los separa
+C 0xD2DE linea 88
+C 0xD335.1 en la fase 2, la 65
+C 0xD33B en la 3, otra vez la 63
+C 0xD367 44
+C 0xD396 640: el principio de la fase 3
+C 0xD39C con sus enemigos y su decorado
+C 0xD3CD por cuatro, mas los dos bits de abajo
+C 0xD3E5 baja, o sube al principio
+C 0xD411 un poco mas
+C 0xD44A.1 a cuanto esta
+C 0xD487.2 hasta la 47 no la suelta
+C 0xD496 y cuatro mas abajo
+C 0xC401.2 la linea 34 menos ocho por paso

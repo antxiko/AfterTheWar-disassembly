@@ -1,0 +1,11 @@
+# Generado por tools/anota.py a partir de src/*.mano. No se edita.
+B 0x88b8 ===== AFTER THE WAR: EL PRINCIPIO DEL FICHERO A1 =====
+B 0x88b8 Los ficheros A1, A2 y A3 se cargan en el mismo sitio, y cada uno trae delante quien lo quita de ahi. Es igual en las dos caras
+L 0x88b8 traslado
+C 0x88b9 la ranura secundaria con RAM
+C 0x88bf RAM en la pagina 1; la 0 sigue siendo la BIOS
+C 0x88c4 lo que va detras de este programa
+C 0x88c7 a 0x4000, donde el MSX tiene el BASIC
+C 0x88ca 16.384 bytes
+C 0x88cf el BASIC, otra vez en su sitio, para seguir cargando
+C 0x88bc a la ranura secundaria

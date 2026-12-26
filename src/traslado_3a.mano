@@ -1,0 +1,6 @@
+B 0x88b8 ===== AFTER THE WAR: EL PRINCIPIO DEL FICHERO A3 (CARA A) =====
+L 0x88b8 traslado
+C 0x88b9 la ranura secundaria con RAM
+C 0x88bf RAM en las paginas 0 y 1, y ya no se vuelve al BASIC
+C 0x88c4 los 31 bytes de detras, el resto de este programa
+C 0x88c7 se apartan a donde acaba el juego: lo que viene ahora va a pisar esto
